@@ -175,6 +175,19 @@
   cited_in:
   - copies-lineages-and-noise
   sort: attwell 2001 an energy budget for signaling in the gr
+- key: avin2005identifiability
+  authors:
+  - Avin, C.
+  - Shpitser, I.
+  - Pearl, J.
+  year: 2005
+  title: Identifiability of path-specific effects
+  venue: Proc. IJCAI
+  kind: inproceedings
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: avin 2005 identifiability of path-specific effects
 - key: babbush2021focus
   authors:
   - Babbush, R.
@@ -226,6 +239,7 @@
   topic: causation
   cited_in:
   - qubits-for-causal-compression
+  - causal-graphs-a-primer
   sort: balke 1994 probabilistic evaluation of counterfactu
 - key: bareinboim2016causal
   authors:
@@ -252,6 +266,7 @@
   topic: causation
   cited_in:
   - post-pearl
+  - causal-graphs-a-primer
   sort: bareinboim 2022 on pearl's hierarchy and the foundations
 - key: bartlett1932remembering
   authors:
@@ -300,6 +315,7 @@
   cited_in:
   - paths-not-taken
   - interference-not-parallelism
+  - causal-graphs-a-primer
   sort: beckers 2019 abstracting causal models
 - key: beckers2019approximate
   authors:
@@ -415,6 +431,20 @@
   cited_in:
   - copies-lineages-and-noise
   sort: boerlin 2013 predictive coding of dynamical variables
+- key: bongers2021foundations
+  authors:
+  - Bongers, S.
+  - Forré, P.
+  - Peters, J.
+  - Mooij, J. M.
+  year: 2021
+  title: Foundations of structural causal models with cycles and latent variables
+  venue: Annals of Statistics 49(5), 2885
+  kind: article
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: 'bongers 2021 foundations of structural causal models '
 - key: bowers2023top
   authors:
   - Bowers, M.
@@ -431,6 +461,7 @@
   topic: programs
   cited_in:
   - program-fragments-as-compression
+  - computing-the-causal-graph
   sort: bowers 2023 top-down synthesis for library learning
 - key: boyer1998tight
   authors:
@@ -660,6 +691,20 @@
   - interference-not-parallelism
   - the-research-path-forward
   sort: 'chalupka 2017 causal feature learning: an overview'
+- key: charig1986comparison
+  authors:
+  - Charig, C. R.
+  - Webb, D. R.
+  - Payne, S. R.
+  - Wickham, J. E. A.
+  year: 1986
+  title: Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy
+  venue: BMJ 292, 879
+  kind: article
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: charig 1986 comparison of treatment of renal calculi
 - key: chowdhery2022palm
   authors:
   - Chowdhery, A.
@@ -672,6 +717,18 @@
   cited_in:
   - paths-not-taken
   sort: 'chowdhery 2022 palm: scaling language modeling with pat'
+- key: church1936some
+  authors:
+  - Church, A.
+  - Rosser, J. B.
+  year: 1936
+  title: Some properties of conversion
+  venue: Trans. AMS 39(3), 472
+  kind: article
+  topic: possibility
+  cited_in:
+  - causal-graphs-a-primer
+  sort: church 1936 some properties of conversion
 - key: coecke2010mathematical
   authors:
   - Coecke, B.
@@ -995,6 +1052,7 @@
   topic: causation
   cited_in:
   - opening-the-markov-blanket
+  - causal-graphs-a-primer
   sort: 'eberhardt 2005 on the number of experiments sufficient '
 - key: ecoffet2021first
   authors:
@@ -1065,6 +1123,7 @@
   - thirty-papers-behind-the-discussion
   - the-research-path-forward
   - program-fragments-as-compression
+  - computing-the-causal-graph
   sort: 'ellis 2021 dreamcoder: bootstrapping inductive prog'
 - key: engels2024not
   authors:
@@ -1348,6 +1407,7 @@
   - opening-the-markov-blanket
   - interference-not-parallelism
   - thirty-papers-behind-the-discussion
+  - causal-graphs-a-primer
   sort: geiger 2021 causal abstractions of neural networks
 - key: geiger2025causal
   authors:
@@ -1399,6 +1459,18 @@
   - qubits-for-causal-compression
   - interference-not-parallelism
   sort: gilligan-lee 2025 quantum oracles give an advantage for id
+- key: glasserman1992some
+  authors:
+  - Glasserman, P.
+  - Yao, D. D.
+  year: 1992
+  title: Some guidelines and guarantees for common random numbers
+  venue: Management Science 38(6), 884
+  kind: article
+  topic: simulation
+  cited_in:
+  - computing-the-causal-graph
+  sort: glasserman 1992 some guidelines and guarantees for commo
 - key: glasserman2004monte
   authors:
   - Glasserman, P.
@@ -1563,6 +1635,40 @@
   cited_in:
   - copies-lineages-and-noise
   sort: gupta 2015 deep learning with limited numerical pre
+- key: halpern2005causes
+  authors:
+  - Halpern, J. Y.
+  - Pearl, J.
+  year: 2005
+  title: 'Causes and explanations: a structural-model approach. Part I: Causes'
+  venue: British Journal for the Philosophy of Science 56(4), 843
+  kind: article
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: 'halpern 2005 causes and explanations: a structural-mo'
+- key: halpern2015modification
+  authors:
+  - Halpern, J. Y.
+  year: 2015
+  title: A modification of the Halpern-Pearl definition of causality
+  venue: Proc. IJCAI
+  kind: inproceedings
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: halpern 2015 a modification of the halpern-pearl defi
+- key: halpern2016actual
+  authors:
+  - Halpern, J. Y.
+  year: 2016
+  title: Actual Causality
+  venue: MIT Press
+  kind: book
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: halpern 2016 actual causality
 - key: hansen2001completely
   authors:
   - Hansen, N.
@@ -1613,6 +1719,18 @@
   cited_in:
   - copies-lineages-and-noise
   sort: he 2025 defeating nondeterminism in llm inferenc
+- key: hernan2020causal
+  authors:
+  - Hernán, M. A.
+  - Robins, J. M.
+  year: 2020
+  title: 'Causal Inference: What If'
+  venue: Chapman & Hall/CRC
+  kind: book
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: 'hernan 2020 causal inference: what if'
 - key: hinton1987learning
   authors:
   - Hinton, G. E.
@@ -1746,6 +1864,18 @@
   cited_in:
   - opening-the-markov-blanket
   sort: 'hu 2020 difftaichi: differentiable programming f'
+- key: huang2006pearls
+  authors:
+  - Huang, Y.
+  - Valtorta, M.
+  year: 2006
+  title: Pearl's calculus of intervention is complete
+  venue: Proc. UAI
+  kind: inproceedings
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: huang 2006 pearl's calculus of intervention is comp
 - key: huang2021power
   authors:
   - Huang, H.-Y.
@@ -2011,6 +2141,17 @@
   cited_in:
   - paths-not-taken
   sort: 'lambert 2024 tulu 3: pushing frontiers in open langua'
+- key: lamport1978time
+  authors:
+  - Lamport, L.
+  year: 1978
+  title: Time, clocks, and the ordering of events in a distributed system
+  venue: Comm. ACM 21(7), 558
+  kind: article
+  topic: possibility
+  cited_in:
+  - causal-graphs-a-primer
+  sort: lamport 1978 time, clocks, and the ordering of events
 - key: landauer1961irreversibility
   authors:
   - Landauer, R.
@@ -2270,6 +2411,28 @@
   cited_in:
   - contemplative-ai
   sort: 'matsumura 0 empathic active inference: active infere'
+- key: mazurkiewicz1977concurrent
+  authors:
+  - Mazurkiewicz, A.
+  year: 1977
+  title: Concurrent program schemes and their interpretations
+  venue: DAIMI Report PB-78, Aarhus University
+  kind: techreport
+  topic: possibility
+  cited_in:
+  - causal-graphs-a-primer
+  sort: mazurkiewicz 1977 concurrent program schemes and their int
+- key: mccarthy1960recursive
+  authors:
+  - McCarthy, J.
+  year: 1960
+  title: Recursive functions of symbolic expressions and their computation by machine, Part I
+  venue: Comm. ACM 3(4), 184
+  kind: article
+  topic: programs
+  cited_in:
+  - computing-the-causal-graph
+  sort: mccarthy 1960 recursive functions of symbolic expressi
 - key: mcmahan2017communication
   authors:
   - McMahan, B.
@@ -2368,6 +2531,17 @@
   cited_in:
   - copies-lineages-and-noise
   sort: moreno-bote 2014 information-limiting correlations
+- key: murphy2002dynamic
+  authors:
+  - Murphy, K. P.
+  year: 2002
+  title: 'Dynamic Bayesian Networks: Representation, Inference and Learning'
+  venue: PhD thesis, UC Berkeley
+  kind: misc
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: 'murphy 2002 dynamic bayesian networks: representatio'
 - key: nader2000fear
   authors:
   - Nader, K.
@@ -2418,6 +2592,17 @@
   cited_in:
   - copies-lineages-and-noise
   sort: neumann 1956 probabilistic logics and the synthesis o
+- key: newman1942theories
+  authors:
+  - Newman, M. H. A.
+  year: 1942
+  title: On theories with a combinatorial definition of "equivalence"
+  venue: Annals of Mathematics 43(2), 223
+  kind: article
+  topic: possibility
+  cited_in:
+  - causal-graphs-a-primer
+  sort: newman 1942 on theories with a combinatorial definit
 - key: ng2000pegasus
   authors:
   - Ng, A. Y.
@@ -2467,6 +2652,7 @@
   cited_in:
   - the-research-path-forward
   - program-fragments-as-compression
+  - computing-the-causal-graph
   sort: o'neill 2001 grammatical evolution
 - key: odlingsmee2003niche
   authors:
@@ -2481,6 +2667,16 @@
   cited_in:
   - paths-not-taken
   sort: 'odling-smee 2003 niche construction: the neglected proces'
+- key: onnxruntime2026operators
+  authors: []
+  year: 2026
+  title: 'ONNX Runtime documentation: supported operators and data types; DirectML execution provider'
+  venue: onnxruntime.ai
+  kind: misc
+  topic: learning
+  cited_in:
+  - computing-the-causal-graph
+  sort: 'onnx runtime documentation: supported operators and data types; directml execution provider 2026 onnx runtime documentation: supported op'
 - key: orfi2024bounding
   authors:
   - Orfi, A.
@@ -2534,6 +2730,61 @@
   cited_in:
   - interference-not-parallelism
   sort: park 2024 the linear representation hypothesis and
+- key: pearl1988probabilistic
+  authors:
+  - Pearl, J.
+  year: 1988
+  title: Probabilistic Reasoning in Intelligent Systems
+  venue: Morgan Kaufmann
+  kind: book
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: pearl 1988 probabilistic reasoning in intelligent s
+- key: pearl1993comment
+  authors:
+  - Pearl, J.
+  year: 1993
+  title: 'Comment: graphical models, causality and intervention'
+  venue: Statistical Science 8(3), 266
+  kind: article
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: 'pearl 1993 comment: graphical models, causality and'
+- key: pearl1995causal
+  authors:
+  - Pearl, J.
+  year: 1995
+  title: Causal diagrams for empirical research
+  venue: Biometrika 82(4), 669
+  kind: article
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: pearl 1995 causal diagrams for empirical research
+- key: pearl1999probabilities
+  authors:
+  - Pearl, J.
+  year: 1999
+  title: 'Probabilities of causation: three counterfactual interpretations and their identification'
+  venue: Synthese 121, 93
+  kind: article
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: 'pearl 1999 probabilities of causation: three counte'
+- key: pearl2001direct
+  authors:
+  - Pearl, J.
+  year: 2001
+  title: Direct and indirect effects
+  venue: Proc. UAI
+  kind: inproceedings
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: pearl 2001 direct and indirect effects
 - key: pearl2009causality
   authors:
   - Pearl, J.
@@ -2545,6 +2796,7 @@
   cited_in:
   - paths-not-taken
   - qubits-for-causal-compression
+  - causal-graphs-a-primer
   sort: 'pearl 2009 causality: models, reasoning, and infere'
 - key: pearl2014external
   authors:
@@ -2558,6 +2810,31 @@
   cited_in:
   - post-pearl
   sort: 'pearl 2014 external validity: from do-calculus to t'
+- key: pearl2016causal
+  authors:
+  - Pearl, J.
+  - Glymour, M.
+  - Jewell, N. P.
+  year: 2016
+  title: 'Causal Inference in Statistics: A Primer'
+  venue: Wiley
+  kind: book
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: 'pearl 2016 causal inference in statistics: a primer'
+- key: pearl2018book
+  authors:
+  - Pearl, J.
+  - Mackenzie, D.
+  year: 2018
+  title: The Book of Why
+  venue: Basic Books
+  kind: book
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: pearl 2018 the book of why
 - key: pearl2019seven
   authors:
   - Pearl, J.
@@ -2595,6 +2872,19 @@
   - paths-not-taken
   - thirty-papers-behind-the-discussion
   sort: peters 2016 causal inference by using invariant pred
+- key: peters2017elements
+  authors:
+  - Peters, J.
+  - Janzing, D.
+  - Schölkopf, B.
+  year: 2017
+  title: Elements of Causal Inference
+  venue: MIT Press
+  kind: book
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: peters 2017 elements of causal inference
 - key: plate1995holographic
   authors:
   - Plate, T. A.
@@ -2617,6 +2907,18 @@
   cited_in:
   - copies-lineages-and-noise
   sort: price 1970 selection and covariance
+- key: propp1996exact
+  authors:
+  - Propp, J. G.
+  - Wilson, D. B.
+  year: 1996
+  title: Exact sampling with coupled Markov chains and applications to statistical mechanics
+  venue: Random Structures & Algorithms 9(1-2), 223
+  kind: article
+  topic: simulation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: propp 1996 exact sampling with coupled markov chain
 - key: qiu2025evolution
   authors:
   - Qiu, X.
@@ -2697,6 +2999,7 @@
   topic: curiosity
   cited_in:
   - program-fragments-as-compression
+  - computing-the-causal-graph
   sort: rissanen 1978 modeling by shortest data description
 - key: romeraparedes2024mathematical
   authors:
@@ -2721,6 +3024,7 @@
   topic: abstraction
   cited_in:
   - interference-not-parallelism
+  - causal-graphs-a-primer
   sort: rubenstein 2017 causal consistency of structural equatio
 - key: rubinstein2004cross
   authors:
@@ -2786,6 +3090,20 @@
   cited_in:
   - copies-lineages-and-noise
   sort: salimans 2017 evolution strategies as a scalable alter
+- key: salmon2011parallel
+  authors:
+  - Salmon, J. K.
+  - Moraes, M. A.
+  - Dror, R. O.
+  - Shaw, D. E.
+  year: 2011
+  title: 'Parallel random numbers: as easy as 1, 2, 3'
+  venue: Proc. SC11
+  kind: inproceedings
+  topic: simulation
+  cited_in:
+  - computing-the-causal-graph
+  sort: 'salmon 2011 parallel random numbers: as easy as 1, 2'
 - key: salzberg1995lovingkindness
   authors:
   - Salzberg, S.
@@ -2839,6 +3157,7 @@
   topic: programs
   cited_in:
   - program-fragments-as-compression
+  - computing-the-causal-graph
   sort: schmidhuber 2004 optimal ordered problem solver
 - key: schmidhuber2009driven
   authors:
@@ -2863,6 +3182,7 @@
   cited_in:
   - paths-not-taken
   - opening-the-markov-blanket
+  - computing-the-causal-graph
   sort: schmidhuber 2010 formal theory of creativity, fun, and in
 - key: scholkopf2021toward
   authors:
@@ -2953,6 +3273,18 @@
   cited_in:
   - interference-not-parallelism
   sort: shor 1997 polynomial-time algorithms for prime fac
+- key: shpitser2006identification
+  authors:
+  - Shpitser, I.
+  - Pearl, J.
+  year: 2006
+  title: Identification of joint interventional distributions in recursive semi-Markovian causal models
+  venue: Proc. AAAI
+  kind: inproceedings
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: shpitser 2006 identification of joint interventional d
 - key: shumailov2024ai
   authors:
   - Shumailov, I.
@@ -2982,6 +3314,28 @@
   cited_in:
   - interference-not-parallelism
   sort: simon 1997 on the power of quantum computation
+- key: simonyi1995death
+  authors:
+  - Simonyi, C.
+  year: 1995
+  title: The death of computer languages, the birth of intentional programming
+  venue: Microsoft Research technical report MSR-TR-95-52
+  kind: techreport
+  topic: programs
+  cited_in:
+  - computing-the-causal-graph
+  sort: simonyi 1995 the death of computer languages, the bir
+- key: simpson1951interpretation
+  authors:
+  - Simpson, E. H.
+  year: 1951
+  title: The interpretation of interaction in contingency tables
+  venue: JRSS B 13(2), 238
+  kind: article
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: simpson 1951 the interpretation of interaction in con
 - key: sipper1997phylogenetic
   authors:
   - Sipper, M.
@@ -2998,6 +3352,7 @@
   cited_in:
   - paths-not-taken
   - thirty-papers-behind-the-discussion
+  - computing-the-causal-graph
   sort: sipper 1997 a phylogenetic, ontogenetic, and epigene
 - key: smith2020active
   authors:
@@ -3051,6 +3406,31 @@
   cited_in:
   - copies-lineages-and-noise
   sort: song 2005 highly nonrandom features of synaptic co
+- key: spirtes2000causation
+  authors:
+  - Spirtes, P.
+  - Glymour, C.
+  - Scheines, R.
+  year: 2000
+  title: Causation, Prediction, and Search (2nd ed.)
+  venue: MIT Press
+  kind: book
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: spirtes 2000 causation, prediction, and search (2nd e
+- key: spirtes2004causal
+  authors:
+  - Spirtes, P.
+  - Scheines, R.
+  year: 2004
+  title: Causal inference of ambiguous manipulations
+  venue: Philosophy of Science 71(5), 833
+  kind: article
+  topic: abstraction
+  cited_in:
+  - causal-graphs-a-primer
+  sort: spirtes 2004 causal inference of ambiguous manipulati
 - key: srivastava2014dropout
   authors:
   - Srivastava, N.
@@ -3405,6 +3785,7 @@
   topic: causation
   cited_in:
   - opening-the-markov-blanket
+  - causal-graphs-a-primer
   sort: 'tian 2000 probabilities of causation: bounds and i'
 - key: varela1991embodied
   authors:
@@ -3430,6 +3811,18 @@
   cited_in:
   - qubits-for-causal-compression
   sort: verdon 2019 quantum hamiltonian-based models and the
+- key: verma1990equivalence
+  authors:
+  - Verma, T.
+  - Pearl, J.
+  year: 1990
+  title: Equivalence and synthesis of causal models
+  venue: Proc. UAI
+  kind: inproceedings
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: verma 1990 equivalence and synthesis of causal mode
 - key: devries2025expected
   authors:
   - de Vries, B.
@@ -3518,6 +3911,17 @@
   - paths-not-taken
   - thirty-papers-behind-the-discussion
   sort: whittington 2022 relating transformers to models and neur
+- key: widynski2022squares
+  authors:
+  - Widynski, B.
+  year: 2022
+  title: 'Squares: a fast counter-based RNG'
+  venue: arXiv:2004.06278
+  kind: misc
+  topic: simulation
+  cited_in:
+  - computing-the-causal-graph
+  sort: 'widynski 2022 squares: a fast counter-based rng'
 - key: williams1992simple
   authors:
   - Williams, R. J.
@@ -3602,6 +4006,17 @@
   cited_in:
   - copies-lineages-and-noise
   sort: 'wortsman 2022 model soups: averaging weights of multip'
+- key: wright1921correlation
+  authors:
+  - Wright, S.
+  year: 1921
+  title: Correlation and causation
+  venue: Journal of Agricultural Research 20, 557
+  kind: article
+  topic: causation
+  cited_in:
+  - causal-graphs-a-primer
+  sort: wright 1921 correlation and causation
 - key: xia2021causal
   authors:
   - Xia, K.
