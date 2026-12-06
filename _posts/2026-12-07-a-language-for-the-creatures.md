@@ -1,6 +1,6 @@
 ---
 title: "A Language for the Creatures"
-date: 2026-12-07 17:30:00 +1300
+date: 2026-12-07 11:15:00 +1300
 tags: [led-creatures, counterfactuals, causality, simulation, abstraction, roadmap, panel]
 description: "Twelve decisions about how creature behaviour is written, stored and run, and the one mechanism that three unrelated requirements turned out to share."
 image:
