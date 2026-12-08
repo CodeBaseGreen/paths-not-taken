@@ -1,6 +1,6 @@
 ---
 title: "A Psi-Shaped Mind for Code Creatures"
-date: 2026-12-08 18:30:00 +1300
+date: 2026-12-08 16:00:00 +1300
 tags: [led-creatures, abstraction, curiosity, counterfactuals, simulation, panel]
 description: "Motivation, emotion and action selection as one fixed matrix kernel, and what happened when a design sheet from 2021 turned up halfway through the discussion."
 image:
