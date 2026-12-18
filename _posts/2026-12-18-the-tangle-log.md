@@ -1,7 +1,7 @@
 ---
 title: "The Tangle Log"
 date: 2026-12-18 22:40:00 +1300
-tags: [causality, counterfactuals, abstraction, phase-2]
+tags: [causality, counterfactuals, abstraction, phase-2, panel]
 description: "Sparse, self-organising logging for causal discovery inside a network that was never built to be read."
 image:
   path: /assets/img/posts/cover-the-tangle-log.jpg
@@ -75,3 +75,30 @@ produce beautiful structure from nothing at all.
 It follows [Causal Graphs: a Primer]({{ '/posts/causal-graphs-a-primer/' | relative_url }}),
 [Post Pearl]({{ '/posts/post-pearl/' | relative_url }}) and
 [Better AI, as in Better for Humans]({{ '/posts/better-ai-as-in-better-for-humans/' | relative_url }}).
+
+## Panel discussion
+
+Daniel, Hugh, Clara, Maya and Ravi are joined by Ingrid, a statistical physicist, for the sandpile and the
+critical state. Clara is the learner, and the three pieces of mathematics are taught to her. 55 minutes, in
+16 chapters.
+
+<audio controls preload="none" style="width:100%" src="{{ '/assets/audio/Tangle-Log-Panel.mp3' | relative_url }}"></audio>
+
+| Time | Chapter |
+|---:|:---|
+| 0:00 | Welcome, and a new voice |
+| 1:50 | What we are actually hunting for |
+| 4:41 | The problem in one number |
+| 7:52 | What the mathematics forbids |
+| 15:09 | Sparse representations, from nothing |
+| 18:38 | Overlap, union, and the vote |
+| 21:42 | Fold, level, and the budget |
+| 24:50 | Fractal dimension, and why the fold exponent is it |
+| 28:03 | The sandpile: the rules |
+| 30:50 | Abelian, and why the order is the whole game |
+| 34:36 | Criticality, and the honest objection |
+| 36:50 | Planes, not cubes |
+| 39:40 | Where the planes point |
+| 44:44 | Damping, and what breaks abelian |
+| 48:41 | The test bed, and the negative control |
+| 51:06 | Open questions, and closing |
