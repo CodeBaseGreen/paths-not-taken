@@ -1,6 +1,6 @@
 ---
 title: "The Tangle Log"
-date: 2026-12-18 23:40:00 +1300
+date: 2026-12-18 22:40:00 +1300
 tags: [causality, counterfactuals, abstraction, phase-2]
 description: "Sparse, self-organising logging for causal discovery inside a network that was never built to be read."
 image:
