@@ -62,28 +62,28 @@ first rather than last.
 ## Panel discussion
 
 Daniel, Hugh, Clara, Maya, Ravi and Ingrid are joined by Priya, a mechanistic interpretability researcher,
-since most of the survey is her field. 50 minutes, in 16 chapters.
+since most of the survey is her field. 44 minutes, in 16 chapters.
 
 <audio controls preload="none" style="width:100%" src="{{ '/assets/audio/Close-Work-Elsewhere-Panel.mp3' | relative_url }}"></audio>
 
 | Time | Chapter |
 |---:|:---|
 | 0:00 | Welcome, and a new voice |
-| 1:32 | Stating the claim so someone else could falsify it |
-| 3:47 | The closest thing: a meta-awareness layer, built in 2021 |
-| 7:35 | Contemplative AI, and an uncomfortable overlap |
-| 11:00 | Can a model watch itself? |
-| 14:46 | Causal abstraction: the theory we assumed, written properly |
-| 17:38 | The result that breaks one of our assumptions |
-| 20:16 | Circuit tracing, and a better index than sites |
-| 22:17 | The hydra has a literature now |
-| 26:05 | Faithfulness under attack |
-| 28:28 | How many experiments: the logarithm survives |
-| 31:51 | Adaptive design, and the thing nobody allocates |
-| 34:19 | Criticality, and a result that backs the budget |
-| 37:20 | Sparse representation has another name, and a gift |
-| 42:14 | Compression meets interpretability |
-| 45:24 | What we are alone on, and what could sink it |
+| 1:18 | Stating the claim so someone else could falsify it |
+| 3:12 | The closest thing: a meta-awareness layer, built in 2021 |
+| 6:30 | Contemplative AI, and an uncomfortable overlap |
+| 9:29 | Can a model watch itself? |
+| 12:49 | Causal abstraction: the theory we assumed, written properly |
+| 15:16 | The result that breaks one of our assumptions |
+| 17:37 | Circuit tracing, and a better index than sites |
+| 19:20 | The hydra has a literature now |
+| 22:44 | Faithfulness under attack |
+| 24:44 | How many experiments: the logarithm survives |
+| 27:42 | Adaptive design, and the thing nobody allocates |
+| 29:50 | Criticality, and a result that backs the budget |
+| 32:23 | Sparse representation has another name, and a gift |
+| 36:42 | Compression meets interpretability |
+| 39:30 | What we are alone on, and what could sink it |
 
 It follows [The Fractal Sand Log]({{ '/posts/the-fractal-sand-log/' | relative_url }}) and
 [Causal Graphs: a Primer]({{ '/posts/causal-graphs-a-primer/' | relative_url }}).

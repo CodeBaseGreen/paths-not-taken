@@ -72,7 +72,7 @@ story also fits, nothing has been found. Oja cannot fit anything, which is the o
 ## Panel discussion
 
 Daniel, Clara, Priya, Maya and Hugh. A smaller room than usual for a single argument. No equation is spoken
-aloud in this one — the PDF carries the mathematics and the recording carries the reasoning. 35 minutes, in
+aloud in this one — the PDF carries the mathematics and the recording carries the reasoning. 26 minutes, in
 10 chapters.
 
 <audio controls preload="none" style="width:100%" src="{{ '/assets/audio/Differentiation-Not-Variance-Panel.mp3' | relative_url }}"></audio>
@@ -80,15 +80,15 @@ aloud in this one — the PDF carries the mathematics and the recording carries 
 | Time | Chapter |
 |---:|:---|
 | 0:00 | Why we are revisiting one paragraph |
-| 1:29 | What Oja's rule is actually asking |
-| 3:40 | Loud and irrelevant |
-| 6:47 | The correction that was not a correction |
-| 11:26 | What breaks when you cannot undo the map |
-| 15:04 | Why a rotation, and not just any map |
-| 18:24 | The part that makes it affordable |
-| 21:13 | What supervises the new method |
-| 25:48 | Two jobs, not one |
-| 29:58 | What could still go wrong |
+| 1:12 | What Oja's rule is actually asking |
+| 2:57 | Loud and irrelevant |
+| 5:09 | The correction that was not a correction |
+| 8:29 | What breaks when you cannot undo the map |
+| 11:18 | Why a rotation, and not just any map |
+| 13:22 | The part that makes it affordable |
+| 15:45 | What supervises the new method |
+| 18:40 | Two jobs, not one |
+| 22:00 | What could still go wrong |
 
 It corrects [The Fractal Sand Log]({{ '/posts/the-fractal-sand-log/' | relative_url }}) and follows
 [Close Work, Elsewhere]({{ '/posts/close-work-elsewhere/' | relative_url }}), which is where the problem
