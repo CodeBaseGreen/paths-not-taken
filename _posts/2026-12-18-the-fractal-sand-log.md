@@ -1,10 +1,12 @@
 ---
-title: "The Tangle Log"
+title: "The Fractal Sand Log"
 date: 2026-12-18 22:40:00 +1300
 tags: [causality, counterfactuals, abstraction, phase-2, panel]
+redirect_from:
+  - /posts/the-tangle-log/
 description: "Sparse, self-organising logging for causal discovery inside a network that was never built to be read."
 image:
-  path: /assets/img/posts/cover-the-tangle-log.jpg
+  path: /assets/img/posts/cover-the-fractal-sand-log.jpg
   alt: "Sand piling up on the cells of a log, with one cell at threshold toppling and splitting while a quiet region gives a doubling back"
 ---
 
@@ -40,7 +42,7 @@ each tree share a fixed budget of doublings. Resolution is traded between levels
 from the abelian sandpile: surprise falls as sand, a cell that reaches its threshold topples, and buys a
 doubling from a region with nothing to lose.
 
-![Planes by default, with joint cells grown only where two planes light up at once, and Oja units rotating the planes toward the direction along which interventions do the most work](/assets/img/posts/fig-tangle-planes.png){: width="1650" }
+![Planes by default, with joint cells grown only where two planes light up at once, and Oja units rotating the planes toward the direction along which interventions do the most work](/assets/img/posts/fig-fractal-sand-planes.png){: width="1650" }
 _Planes add where cubes multiply — but a plane pair cannot say which site, at which moment. Joint cells are grown only where both planes are strongly active together._
 
 **Three pieces of mathematics are taught from nothing**, because the design only makes sense if you can see
@@ -70,7 +72,7 @@ would show the approach is wrong, and a test bed: induction heads in a two-layer
 control, and — the part most easily skipped — a negative control, because a critical system will happily
 produce beautiful structure from nothing at all.
 
-[Read the document (PDF, 16 pages)]({{ '/assets/pdf/The-Tangle-Log.pdf' | relative_url }})
+[Read the document (PDF, 16 pages)]({{ '/assets/pdf/The-Fractal-Sand-Log.pdf' | relative_url }})
 
 It follows [Causal Graphs: a Primer]({{ '/posts/causal-graphs-a-primer/' | relative_url }}),
 [Post Pearl]({{ '/posts/post-pearl/' | relative_url }}) and
@@ -82,7 +84,7 @@ Daniel, Hugh, Clara, Maya and Ravi are joined by Ingrid, a statistical physicist
 critical state. Clara is the learner, and the three pieces of mathematics are taught to her. 55 minutes, in
 16 chapters.
 
-<audio controls preload="none" style="width:100%" src="{{ '/assets/audio/Tangle-Log-Panel.mp3' | relative_url }}"></audio>
+<audio controls preload="none" style="width:100%" src="{{ '/assets/audio/Fractal-Sand-Log-Panel.mp3' | relative_url }}"></audio>
 
 | Time | Chapter |
 |---:|:---|
@@ -101,4 +103,4 @@ critical state. Clara is the learner, and the three pieces of mathematics are ta
 | 39:40 | Where the planes point |
 | 44:44 | Damping, and what breaks abelian |
 | 48:41 | The test bed, and the negative control |
-| 51:06 | Open questions, and closing |
+| 51:07 | Open questions, and closing |
