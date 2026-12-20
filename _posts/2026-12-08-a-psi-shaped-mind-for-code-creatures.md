@@ -75,6 +75,22 @@ specification.
 
 [Read the discussion (PDF, 38 pages)]({{ '/assets/pdf/A-Psi-Shaped-Mind-for-Code-Creatures.pdf' | relative_url }})
 
+### The companion: every cell, worked
+
+A second document goes with this one, written as the deliberately boring version. Where the
+discussion argues about what the design should be, the companion does nothing but point at
+tables and say which row, which column, which cell, and what arithmetic happens to it. All
+twenty-four operations in order, the full Dog species tables with their real values, then
+Rex taken through all five stages a number at a time --- and the same frame run again for a
+bold creature and a timid one, to show where personality actually enters. It ends with a
+glowing footprint, which is the same five stages with four of them empty, and six sparks
+from a collision, which is where deterministic spawn addressing earns its keep.
+
+It also carries two warnings the discussion does not: margins versus steps, and the
+rescaling collapse.
+
+[Read the companion (PDF, 26 pages)]({{ '/assets/pdf/Psi-Mind-The-Five-Stages.pdf' | relative_url }})
+
 ## Panel discussion
 
 The panel gains Rowan, a comparative ethologist who works on juvenile behaviour and spends the
