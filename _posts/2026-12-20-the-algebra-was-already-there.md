@@ -1,6 +1,6 @@
 ---
 title: "The Algebra Was Already There"
-date: 2026-12-20 16:30:00 +1300
+date: 2026-12-20 15:00:00 +1300
 tags: [abstraction, counterfactuals, simulation, reading-list, panel]
 description: "A survey we cited in passing turns out to specify an algebra the design already half-implements, and to close an open question we had written down as unsolved."
 image:
