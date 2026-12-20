@@ -13,8 +13,8 @@ That is its one sentence. Reading *The Phantastic Organ: predictive processing i
 (Friston and Parr, *Frontiers in Psychology*, September 2026) produced a great deal of
 surprise, and not the technical kind.
 
-The paper is a review — predictive coding from Elias in 1955 through to structure learning
-now. Its value here is not novelty. It is that reading it properly exposed a mechanism this
+The paper is [*The Phantastic Organ: predictive processing in the brain*](https://doi.org/10.3389/fpsyg.2026.1901293),
+a review running from Elias in 1955 through to structure learning now. Its value here is not novelty. It is that reading it properly exposed a mechanism this
 programme needed and had no name for, a bridge from the theory to the object the programme
 actually studies, and a reading list the archive wrote for itself and then did not follow.
 
@@ -110,6 +110,24 @@ place in a trained network where a valuation has been computed and the action ha
 been selected.
 
 [Read the note (PDF, 5 pages)]({{ '/assets/pdf/Surprise-Not-Minimised.pdf' | relative_url }})
+
+## The papers
+
+The Friston and Parr review is open access under CC BY, so a copy is kept here as well as
+linked, in case the publisher's link moves.
+
+- Friston, K. & Parr, T. (2026). The phantastic organ: predictive processing in the brain.
+  *Frontiers in Psychology* 17, 1901293.
+  [Publisher](https://doi.org/10.3389/fpsyg.2026.1901293) ·
+  [local copy (PDF, 20 pages)]({{ '/assets/pdf/Friston-Parr-2026-The-Phantastic-Organ.pdf' | relative_url }})
+- Sandved-Smith, L., Hesp, C., Mattout, J., Friston, K., Lutz, A. & Ramstead, M. J. D. (2021).
+  Towards a computational phenomenology of mental action. *Neuroscience of Consciousness*
+  2021(2), niab018. [Publisher](https://doi.org/10.1093/nc/niab018)
+- Laukkonen, R. E., Friston, K. J. & Chandaria, S. (2025). A beautiful loop: an active
+  inference theory of consciousness. *Neuroscience & Biobehavioral Reviews* 176, 106296.
+  [Publisher](https://doi.org/10.1016/j.neubiorev.2025.106296)
+- Laukkonen, R. E. et al. (2025). Contemplative artificial intelligence.
+  [arXiv:2504.15125](https://arxiv.org/abs/2504.15125)
 
 ## Panel discussion
 
